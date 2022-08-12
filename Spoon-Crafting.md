@@ -1,0 +1,11 @@
+A spoon is crafted with a plank and a stick underneath it.
+
+Holding `gunpowder` in your offhand and using the spoon will place the it.  
+Holding `redstone`  in your offhand and using the spoon will place `color tubes`.
+
+Most blocks from the mod are crafted by hitting blocks into other blocks with the spoon.
+
+Hitting `Sculk` into a `Redstone block` (interchangable) will create a `Item stack computer`  
+Hitting `Soulsand` into a `Obsidian block` creates a `Block placer`  
+Hitting `Obsidian` into a `Dispencer` creates an `Obsidian dispencer`  
+Hitting `Piston` into a `Crafting table` creates an `Auto crafter`
