@@ -10,8 +10,8 @@ Hitting `Soulsand` into a `Obsidian block` creates a `Block placer`
 Hitting `Obsidian` into a `Dispencer` creates an `Obsidian dispencer`  
 Hitting `Piston` into a `Crafting table` creates an `Auto crafter`
 
-Hitting a `Blackstone` while holding a `iron_ingot` creates a `pipe`
-Hitting a `Iron block` into a `Blackstone` creates an `entrance pipe`
-Hitting a `Hopper` into a `Blackstone` creates an `unloading pipe`
-Hitting a `pipe` while holding a `copper ingot` creates a `prioritizing pipe`
+Hitting a `Blackstone` while holding a `iron_ingot` creates a `pipe`  
+Hitting a `Iron block` into a `Blackstone` creates an `entrance pipe`  
+Hitting a `Hopper` into a `Blackstone` creates an `unloading pipe`  
+Hitting a `pipe` while holding a `copper ingot` creates a `prioritizing pipe`  
 Hitting a `pipe` while holding a `gold ingot` creates a `filtering pipe`
