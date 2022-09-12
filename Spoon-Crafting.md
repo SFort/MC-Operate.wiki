@@ -15,3 +15,6 @@ Hitting a `Iron block` into a `Blackstone` creates an `entrance pipe`
 Hitting a `Hopper` into a `Blackstone` creates an `unloading pipe`  
 Hitting a `pipe` while holding a `copper ingot` creates a `prioritizing pipe`  
 Hitting a `pipe` while holding a `gold ingot` creates a `filtering pipe`
+
+Hitting a `Item stack computer` while holding a `paper` will craft a Item cylinder and transfer the item instructions to it
+Hitting a `Hopper` into a `Copper block` will create a `Item Cylinder stand`
