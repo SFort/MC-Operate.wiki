@@ -18,3 +18,6 @@ Hitting a `pipe` while holding a `gold ingot` creates a `filtering pipe`
 
 Hitting a `Item stack computer` while holding a `paper` will craft a Item cylinder and transfer the item instructions to it  
 Hitting a `Hopper` into a `Copper block` will create a `Item Cylinder stand`
+
+Hitting a `pipe` while holding an `eye of ender` creates an `overseer pipe`  
+Hitting a `pipe` while holding a `recovery compass` creates a `request pipe`
